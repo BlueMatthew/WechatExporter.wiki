@@ -8,7 +8,7 @@ Features:
 3. Output members in chat 
 4. Export subscriptions (Issue #53, @1226962710)
 
-From @GithubGaoYang
+Issue #62 From @GithubGaoYang
 
 1. 建议增加时间段选择功能
 > 可参考微信“恢复聊天记录至手机-更多选项”的设计
